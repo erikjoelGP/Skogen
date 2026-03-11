@@ -100,8 +100,7 @@ struct SidebarView: View {
 
             Button("Retry") {
                 Task {
-                    let token = CredentialsService().token ?? ""
-                    await sanityService.fetchProjects(token: token)
+                    await sanityService.fetchProjects(token: CredentialsService.shared.token ?? "")
                 }
             }
             .buttonStyle(.borderedProminent)

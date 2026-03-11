@@ -4,6 +4,8 @@ import SwiftUI
 
 @MainActor
 final class CredentialsService: ObservableObject {
+    static let shared = CredentialsService()
+
     @Published var hasCredentials: Bool = false
 
     private static let serviceName = "com.skogen.sanity"

@@ -8,7 +8,7 @@ struct DetailView: View {
     var body: some View {
         ZStack {
             if let project = appState.selectedProject {
-                StudioWebView(project: project, token: credentialsService.token ?? "")
+                StudioWebView(project: project)
             } else {
                 EmptyDetailView()
             }

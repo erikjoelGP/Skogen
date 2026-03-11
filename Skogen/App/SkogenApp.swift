@@ -3,7 +3,7 @@ import SwiftUI
 @main
 struct SkogenApp: App {
     @StateObject private var appState = AppState()
-    @StateObject private var credentialsService = CredentialsService()
+    @StateObject private var credentialsService = CredentialsService.shared
 
     var body: some Scene {
         WindowGroup {

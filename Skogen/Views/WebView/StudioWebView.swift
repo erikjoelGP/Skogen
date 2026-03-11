@@ -3,7 +3,6 @@ import WebKit
 
 struct StudioWebView: View {
     let project: SanityProject
-    let token: String
 
     @State private var isLoading = true
     @State private var loadError: String?
